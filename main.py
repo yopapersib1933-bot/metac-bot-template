@@ -720,14 +720,14 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms={
             "default": GeneralLlm(
-                model="openrouter/openai/gpt-4o-mini",
+                model="openrouter/openrouter/free",
                 temperature=0.3,
                 timeout=40,
                 allowed_tries=2,
             ),
-            "forecaster": "openrouter/openai/gpt-4o-mini", "summarizer": "openrouter/openai/gpt-4o-mini",
-            "researcher": "openrouter/openai/gpt-4o-mini:online",
-            "parser": "openrouter/openai/gpt-4o-mini",
+            "forecaster": "openrouter/openrouter/free", "summarizer": "openrouter/openrouter/free",
+            "researcher": "openrouter/openrouter/free",
+            "parser": "openrouter/openrouter/free",
         },
     )
 
